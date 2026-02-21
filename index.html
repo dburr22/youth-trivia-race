@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youth Trivia Game v2.0</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Youth Trivia Game v2.0</h1>
+
+  <!-- Team Selector -->
+  <div>
+    <label for="team">Select Team:</label>
+    <select id="team"></select>
+  </div>
+
+
+
+  <!-- Question Box -->
+  <div id="question-box">
+    <p id="question">Loading questions...</p>
+    <input type="text" id="answer" placeholder="Type your answer">
+    <button id="submit-btn" onclick="submitAnswer()">Submit</button>
+    <button id="next-btn" onclick="nextQuestion()">Next Question</button>
+    <div id="clue-box" class="hidden"></div>
+
+    <!-- Progress Bar -->
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- Scoreboard -->
+  <h2>Team Scores</h2>
+  <div id="scoreboard">
+    <ul id="score-list"></ul>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+#question-box {
+  margin-top: 20px;
+}
+
+#answer {
+  padding: 5px;
+  margin-right: 10px;
+}
+
+#submit-btn, #next-btn {
+  padding: 5px 10px;
+  margin-top: 10px;
+}
+
+#clue-box {
+  margin-top: 10px;
+  font-weight: bold;
+  color: blue;
+}
+
+.hidden {
+  display: none;
+}
+
+#progress-container {
+  width: 100%;
+  height: 20px;
+  background: #ddd;
+  margin-top: 15px;
+}
+
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  background: green;
+}
